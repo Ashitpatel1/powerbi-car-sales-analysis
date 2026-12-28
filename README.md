@@ -1,6 +1,6 @@
 # powerbi-car-sales-analysis
 
-Project Overview
+Project Overview 
 
 This project is an end-to-end Business Intelligence solution built using Power BI to analyze car sales performance across time, regions, dealers, and product categories.
 The dashboard transforms raw sales data into actionable insights using interactive visualizations, KPIs, and DAX measures, enabling data-driven decision-making for business stakeholders.
